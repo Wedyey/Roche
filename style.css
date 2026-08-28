@@ -1,0 +1,219 @@
+/* \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*/
+
+.navbar{
+    margin: 0;
+    padding: 1rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(248, 195, 222);
+}
+.navbar .acc{
+    display: flex;
+}
+.navbar img{
+    float: left;
+}
+.acc{
+    margin-left: 10px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.acc span{
+    align-self: end;
+
+}
+
+.navbar ul{
+    display: flex;
+    gap: 30px;
+}
+.navbar li{
+    list-style: none;
+}
+.links a{
+    padding: 0px 20px;
+    padding-left: 0px;
+    border-right: 1px solid black;
+    text-decoration: none;
+    color: black;
+    align-self: end;
+    transition: 0.9s;
+}
+
+
+.links li:last-child a{
+    border-right: 0px none;
+}
+
+.links a:hover{
+    color: rgb(184, 38, 63);
+    text-shadow: 0px 0px 15px rgb(173, 91, 105);
+}
+
+/* \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*/
+.fb{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.fb button{
+    font-family: cursive;
+    width: 210px;
+    background-color: rgb(249, 162, 205);
+    border-radius: 10px;
+    border: 2px solid rgba(143, 44, 103, 0.799);
+    padding: 5px;
+    font-weight: 600;
+    font-size: 20px;
+    transition: 0.8s;
+}
+.fb button a{
+    color: rgb(29, 4, 12);
+    transition: 0.8s;
+
+}
+.main-content{
+    width: 100%;
+}
+.aboutMe{
+    padding: 10% 0 0 22%;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+}
+
+.aboutMe img{
+    border-radius: 50%;
+    width: 330px;
+    height: 330px;
+    float: left;
+    border: 4px solid rgba(249, 3, 150, 0.799);
+    box-shadow: 6px 5px 15px black;
+    transition: 0.9s;
+}
+
+.aboutMe .text{
+    border: 2px solid rgba(225, 22, 100, 0.732);
+    border-radius: 30px;
+    padding: 20px;
+    background-color: rgb(253, 212, 234);
+    margin: 30px 0 0 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 40%;
+    text-align: justify;
+    z-index: 2;
+}
+
+.aboutMe .text h2{
+    font-size: 30px;
+}
+
+.aboutMe .text p{
+    line-height: 22px;
+    word-spacing: 3px;
+    opacity: 0.9;
+}
+
+.aboutMe img:hover{
+    opacity: 0.9;
+    border: 3px solid rgb(209, 26, 56);
+    transform: scale(0.9);
+}
+
+.fb button:hover{
+    background-color: rgba(100, 11, 50, 0.886);
+}
+
+.fb button:hover a{
+    color: white;
+}
+
+/* \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*/
+.Hobbies{
+    width: 100%;
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    padding-left: 10%;
+    padding-right: 10%;
+    color: white;
+    
+}
+
+.Hobbies table{
+    padding: 8px;
+    border-radius: 20px;
+}
+.Hobbies thead td{
+    font-size: 20px;
+}
+.Hobbies table,td{
+    border: 1px solid black;
+    line-height:50px;
+    background-color: rgba(100, 11, 50, 0.886);
+    padding-left: 8px;
+}
+
+.Hobbies tbody td{
+    opacity: 0.9;
+}
+
+/* \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*/
+
+.interest{
+    width: 100%;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    padding-left: 10%;
+    padding-right: 10%;
+    color: white;
+}
+
+.interest .container{
+    border: 2px solid pink;
+    background-color: rgba(100, 11, 50, 0.886);
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.interest .header{
+    margin-bottom: 30px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid white;
+}
+.interest .header h3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+.interest .header p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    opacity: 0.9;
+}
+.interest .body{
+    padding-left: 30px;
+    line-height: 25px; 
+    columns: 2;
+    column-gap: 10px;
+}
+.interest li{
+    margin-top: 18px;
+    font-size: 20px;
+}
+
+.interest li span{
+    font-size: 17px;
+    opacity: 0.8;
+}
